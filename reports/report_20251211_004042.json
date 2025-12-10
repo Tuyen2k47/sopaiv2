@@ -1,0 +1,48 @@
+{
+    "session_id": "20251211_004042",
+    "process_name": "Quy trinh lap rap",
+    "date": "2025-12-11",
+    "total_steps_defined": 4,
+    "summary_stats": {
+        "total_pass": 4,
+        "total_fail": 0
+    },
+    "detailed_logs": [
+        {
+            "timestamp": "00:40:59",
+            "step_id": 1,
+            "target_object": "step1",
+            "result": "PASS",
+            "error_type": null,
+            "duration": 8.5,
+            "details": "Step completed successfully"
+        },
+        {
+            "timestamp": "00:41:17",
+            "step_id": 2,
+            "target_object": "step2",
+            "result": "PASS",
+            "error_type": null,
+            "duration": 6.73,
+            "details": "Step completed successfully"
+        },
+        {
+            "timestamp": "00:41:40",
+            "step_id": 3,
+            "target_object": "step3",
+            "result": "PASS",
+            "error_type": null,
+            "duration": 15.43,
+            "details": "Step completed successfully"
+        },
+        {
+            "timestamp": "00:41:53",
+            "step_id": 4,
+            "target_object": "step4",
+            "result": "PASS",
+            "error_type": null,
+            "duration": 4.29,
+            "details": "Step completed successfully"
+        }
+    ]
+}

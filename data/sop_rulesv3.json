@@ -1,0 +1,29 @@
+{
+    "process_name": "Quy trinh lap rap",
+    "steps": [
+        {
+            "step_id": 1,
+            "description": "Step1",
+            "required_action": "HOLDING",
+            "target_object": "step1"
+        },
+        {
+            "step_id": 2,
+            "description": "Step2",
+            "required_action": "HOLDING",
+            "target_object": "step2"
+        },
+        {
+            "step_id": 3,
+            "description": "Step3",
+            "required_action": "HOLDING",
+            "target_object": "step3"
+        },
+        {
+            "step_id": 4,
+            "description": "Step4",
+            "required_action": "HOLDING",
+            "target_object": "step4"
+        }
+    ]
+}
